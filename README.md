@@ -24,7 +24,7 @@ AI service development and planning. I define the problem, set the evaluation cr
 | [장애 대응 에이전트 Ablation](https://github.com/jang961111-hash/incident-agent-ablation) | 개인 과제. 개선을 하나씩 켜고 끄는 7개 구성 비교, 평가 설계, 실험 실행, 결과 분석 | 정답 매뉴얼이 있는 holdout 질문에서 필수 매뉴얼 누락 56%에서 9%로 감소 (다른 AI가 쓴 외부 문항 15개에서는 누락 58%) |
 | [ARGUS](https://jang961111-hash.github.io/projects/argus/) | 5인 팀. 백엔드 설계, 최종 발표. 근거는 에이전트가 만들고 승인은 사람이 하는 워크플로 | SKALA 4기 미니 프로젝트(3일). 화면과 수치는 개인 저장소 기준이고 팀 공식 구현은 Java와 Spring Boot |
 
-전체 21개 프로젝트는 [포트폴리오](https://jang961111-hash.github.io)에 있습니다.
+전체 25개 프로젝트는 [포트폴리오](https://jang961111-hash.github.io)에 있습니다.
 
 ## How I work
 
