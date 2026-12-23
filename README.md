@@ -7,7 +7,7 @@ AI service development and planning. I define the problem, set the evaluation cr
 
 ## Now
 
-- SKALA 4기 (SK AI Leader Academy), 2026.07 - 2026.12 (예정)
+- SKALA 4기 (SK AI Leader Academy), 2026.07.14 - 2026.12.11 수료
 - 안심이음: 어르신이 사기 문자와 전화를 미리 연습해 보는 서비스(국립광주과학관 2026 마이AI랩 선정 개인 과제), [ansimieum.kr](https://ansimieum.kr) 운영, 어르신 20명 1회 현장 실증 (2026.11.13)
 
 ![안심이음 화면](https://jang961111-hash.github.io/projects/ansim-ieum/card-screens.webp)
